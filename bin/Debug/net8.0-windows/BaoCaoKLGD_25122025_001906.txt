@@ -1,0 +1,300 @@
+﻿Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Nhựa An Phát Xanh
+Basic Price: 7970
+Lowest Price: 7950
+Highest Price: 8020
+AvrPrice: 7978
+Change: -20
+Per Change: -0.25
+ToTal Vol: 1444900
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Thủy sản MeKong
+Basic Price: 6700
+Lowest Price: 6950
+Highest Price: 7000
+AvrPrice: 6967
+Change: 250
+Per Change: 3.73
+ToTal Vol: 400
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Tập Đoàn Tiên Sơn Thanh Hóa 
+Basic Price: 3370
+Lowest Price: 3310
+Highest Price: 3370
+AvrPrice: 3342
+Change: -20
+Per Change: -0.59
+ToTal Vol: 14500
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Đầu tư Nhãn hiệu Việt
+Basic Price: 12600
+Lowest Price: 12600
+Highest Price: 12600
+AvrPrice: 0
+Change: 0
+Per Change: 0
+ToTal Vol: 0
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Dịch vụ Nông nghiệp Bình Thuận
+Basic Price: 3160
+Lowest Price: 3120
+Highest Price: 3190
+AvrPrice: 3147
+Change: -30
+Per Change: -0.95
+ToTal Vol: 259800
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Xuất nhập khẩu Thủy sản Bến Tre
+Basic Price: 67300
+Lowest Price: 67000
+Highest Price: 68200
+AvrPrice: 67561
+Change: 700
+Per Change: 1.04
+ToTal Vol: 3400
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: Ngân hàng TMCP Á Châu
+Basic Price: 24200
+Lowest Price: 23950
+Highest Price: 24450
+AvrPrice: 24256
+Change: 100
+Per Change: 0.41
+ToTal Vol: 9009200
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Đầu tư và Xây dựng Bình Dương ACC
+Basic Price: 13850
+Lowest Price: 13550
+Highest Price: 13900
+AvrPrice: 13842
+Change: 50
+Per Change: 0.36
+ToTal Vol: 38300
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Gỗ An Cường
+Basic Price: 35050
+Lowest Price: 34400
+Highest Price: 35300
+AvrPrice: 34835
+Change: 250
+Per Change: 0.71
+ToTal Vol: 148100
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Xuất nhập khẩu Thủy sản Cửu Long An Giang
+Basic Price: 14800
+Lowest Price: 14500
+Highest Price: 15000
+AvrPrice: 14838
+Change: 100
+Per Change: 0.68
+ToTal Vol: 25200
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Clever Group
+Basic Price: 9000
+Lowest Price: 8370
+Highest Price: 9040
+AvrPrice: 8519
+Change: 40
+Per Change: 0.44
+ToTal Vol: 1900
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Sơn Á Đông
+Basic Price: 23300
+Lowest Price: 23350
+Highest Price: 23350
+AvrPrice: 23350
+Change: 50
+Per Change: 0.21
+ToTal Vol: 8300
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Damsan
+Basic Price: 8010
+Lowest Price: 7910
+Highest Price: 8010
+AvrPrice: 7966
+Change: 0
+Per Change: 0
+ToTal Vol: 35000
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Xuất nhập khẩu Nông sản Thực phẩm An Giang
+Basic Price: 12200
+Lowest Price: 12000
+Highest Price: 12300
+AvrPrice: 12175
+Change: 0
+Per Change: 0
+ToTal Vol: 140000
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Đầu tư và Phát triển Bất động sản An Gia
+Basic Price: 14400
+Lowest Price: 14300
+Highest Price: 14500
+AvrPrice: 14386
+Change: 0
+Per Change: 0
+ToTal Vol: 3574100
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Chứng khoán Agribank
+Basic Price: 16250
+Lowest Price: 16150
+Highest Price: 16800
+AvrPrice: 16528
+Change: 250
+Per Change: 1.54
+ToTal Vol: 858700
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Nam Việt
+Basic Price: 27300
+Lowest Price: 26850
+Highest Price: 27350
+AvrPrice: 27021
+Change: -450
+Per Change: -1.65
+ToTal Vol: 1115100
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Chứng khoán APG
+Basic Price: 10500
+Lowest Price: 10350
+Highest Price: 10500
+AvrPrice: 10435
+Change: -50
+Per Change: -0.48
+ToTal Vol: 475500
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Tập đoàn An Phát Holdings
+Basic Price: 6280
+Lowest Price: 6240
+Highest Price: 6350
+AvrPrice: 6262
+Change: 70
+Per Change: 1.11
+ToTal Vol: 557500
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Tập đoàn ASG
+Basic Price: 16950
+Lowest Price: 16900
+Highest Price: 16950
+AvrPrice: 16933
+Change: 0
+Per Change: 0
+ToTal Vol: 300
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Tập đoàn Sao Mai
+Basic Price: 6630
+Lowest Price: 6600
+Highest Price: 6640
+AvrPrice: 6611
+Change: -30
+Per Change: -0.45
+ToTal Vol: 332300
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Tập đoàn Dầu khí An Pha
+Basic Price: 4700
+Lowest Price: 4630
+Highest Price: 4690
+AvrPrice: 4660
+Change: -10
+Per Change: -0.21
+ToTal Vol: 6200
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Dịch vụ Hàng không Taseco
+Basic Price: 76200
+Lowest Price: 75000
+Highest Price: 76800
+AvrPrice: 75700
+Change: -400
+Per Change: -0.52
+ToTal Vol: 23200
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Nông nghiệp BAF Việt Nam
+Basic Price: 35900
+Lowest Price: 35800
+Highest Price: 37000
+AvrPrice: 36479
+Change: 1100
+Per Change: 3.06
+ToTal Vol: 4781300
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Bibica
+Basic Price: 65000
+Lowest Price: 62000
+Highest Price: 64000
+AvrPrice: 63091
+Change: -3000
+Per Change: -4.62
+ToTal Vol: 3300
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Xây dựng & Giao thông Becamex
+Basic Price: 10950
+Lowest Price: 10500
+Highest Price: 10900
+AvrPrice: 10783
+Change: -200
+Per Change: -1.83
+ToTal Vol: 22500
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Tập đoàn Bamboo Capital
+Basic Price: 2530
+Lowest Price: 2530
+Highest Price: 2530
+AvrPrice: 0
+Change: 0
+Per Change: 0
+ToTal Vol: 0
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: Tập đoàn Đầu tư và Phát triển Công nghiệp Becamex - CTCP
+Basic Price: 61200
+Lowest Price: 60300
+Highest Price: 61200
+AvrPrice: 60557
+Change: -800
+Per Change: -1.31
+ToTal Vol: 183800
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Phân bón Bình Điền
+Basic Price: 42550
+Lowest Price: 42300
+Highest Price: 43000
+AvrPrice: 42756
+Change: 100
+Per Change: 0.24
+ToTal Vol: 27800
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: Tổng Công ty cổ phần Bia - Rượu - Nước giải khát Hà Nội
+Basic Price: 32000
+Lowest Price: 31050
+Highest Price: 32000
+AvrPrice: 31400
+Change: -850
+Per Change: -2.66
+ToTal Vol: 300
+

@@ -1,0 +1,1000 @@
+﻿Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Nhựa An Phát Xanh
+Basic Price: 7970
+Lowest Price: 7950
+Highest Price: 8020
+AvrPrice: 7978
+Change: -20
+Per Change: -0.25
+ToTal Vol: 1444900
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Thủy sản MeKong
+Basic Price: 6700
+Lowest Price: 6950
+Highest Price: 7000
+AvrPrice: 6967
+Change: 250
+Per Change: 3.73
+ToTal Vol: 400
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Tập Đoàn Tiên Sơn Thanh Hóa 
+Basic Price: 3370
+Lowest Price: 3310
+Highest Price: 3370
+AvrPrice: 3342
+Change: -20
+Per Change: -0.59
+ToTal Vol: 14500
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Đầu tư Nhãn hiệu Việt
+Basic Price: 12600
+Lowest Price: 12600
+Highest Price: 12600
+AvrPrice: 0
+Change: 0
+Per Change: 0
+ToTal Vol: 0
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Dịch vụ Nông nghiệp Bình Thuận
+Basic Price: 3160
+Lowest Price: 3120
+Highest Price: 3190
+AvrPrice: 3147
+Change: -30
+Per Change: -0.95
+ToTal Vol: 259800
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Xuất nhập khẩu Thủy sản Bến Tre
+Basic Price: 67300
+Lowest Price: 67000
+Highest Price: 68200
+AvrPrice: 67561
+Change: 700
+Per Change: 1.04
+ToTal Vol: 3400
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: Ngân hàng TMCP Á Châu
+Basic Price: 24200
+Lowest Price: 23950
+Highest Price: 24450
+AvrPrice: 24256
+Change: 100
+Per Change: 0.41
+ToTal Vol: 9009200
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Đầu tư và Xây dựng Bình Dương ACC
+Basic Price: 13850
+Lowest Price: 13550
+Highest Price: 13900
+AvrPrice: 13842
+Change: 50
+Per Change: 0.36
+ToTal Vol: 38300
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Gỗ An Cường
+Basic Price: 35050
+Lowest Price: 34400
+Highest Price: 35300
+AvrPrice: 34835
+Change: 250
+Per Change: 0.71
+ToTal Vol: 148100
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Xuất nhập khẩu Thủy sản Cửu Long An Giang
+Basic Price: 14800
+Lowest Price: 14500
+Highest Price: 15000
+AvrPrice: 14838
+Change: 100
+Per Change: 0.68
+ToTal Vol: 25200
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Clever Group
+Basic Price: 9000
+Lowest Price: 8370
+Highest Price: 9040
+AvrPrice: 8519
+Change: 40
+Per Change: 0.44
+ToTal Vol: 1900
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Sơn Á Đông
+Basic Price: 23300
+Lowest Price: 23350
+Highest Price: 23350
+AvrPrice: 23350
+Change: 50
+Per Change: 0.21
+ToTal Vol: 8300
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Damsan
+Basic Price: 8010
+Lowest Price: 7910
+Highest Price: 8010
+AvrPrice: 7966
+Change: 0
+Per Change: 0
+ToTal Vol: 35000
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Xuất nhập khẩu Nông sản Thực phẩm An Giang
+Basic Price: 12200
+Lowest Price: 12000
+Highest Price: 12300
+AvrPrice: 12175
+Change: 0
+Per Change: 0
+ToTal Vol: 140000
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Đầu tư và Phát triển Bất động sản An Gia
+Basic Price: 14400
+Lowest Price: 14300
+Highest Price: 14500
+AvrPrice: 14386
+Change: 0
+Per Change: 0
+ToTal Vol: 3574100
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Chứng khoán Agribank
+Basic Price: 16250
+Lowest Price: 16150
+Highest Price: 16800
+AvrPrice: 16528
+Change: 250
+Per Change: 1.54
+ToTal Vol: 858700
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Nam Việt
+Basic Price: 27300
+Lowest Price: 26850
+Highest Price: 27350
+AvrPrice: 27021
+Change: -450
+Per Change: -1.65
+ToTal Vol: 1115100
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Chứng khoán APG
+Basic Price: 10500
+Lowest Price: 10350
+Highest Price: 10500
+AvrPrice: 10435
+Change: -50
+Per Change: -0.48
+ToTal Vol: 475500
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Tập đoàn An Phát Holdings
+Basic Price: 6280
+Lowest Price: 6240
+Highest Price: 6350
+AvrPrice: 6262
+Change: 70
+Per Change: 1.11
+ToTal Vol: 557500
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Tập đoàn ASG
+Basic Price: 16950
+Lowest Price: 16900
+Highest Price: 16950
+AvrPrice: 16933
+Change: 0
+Per Change: 0
+ToTal Vol: 300
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Tập đoàn Sao Mai
+Basic Price: 6630
+Lowest Price: 6600
+Highest Price: 6640
+AvrPrice: 6611
+Change: -30
+Per Change: -0.45
+ToTal Vol: 332300
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Tập đoàn Dầu khí An Pha
+Basic Price: 4700
+Lowest Price: 4630
+Highest Price: 4690
+AvrPrice: 4660
+Change: -10
+Per Change: -0.21
+ToTal Vol: 6200
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Dịch vụ Hàng không Taseco
+Basic Price: 76200
+Lowest Price: 75000
+Highest Price: 76800
+AvrPrice: 75700
+Change: -400
+Per Change: -0.52
+ToTal Vol: 23200
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Nông nghiệp BAF Việt Nam
+Basic Price: 35900
+Lowest Price: 35800
+Highest Price: 37000
+AvrPrice: 36479
+Change: 1100
+Per Change: 3.06
+ToTal Vol: 4781300
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Bibica
+Basic Price: 65000
+Lowest Price: 62000
+Highest Price: 64000
+AvrPrice: 63091
+Change: -3000
+Per Change: -4.62
+ToTal Vol: 3300
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Xây dựng & Giao thông Becamex
+Basic Price: 10950
+Lowest Price: 10500
+Highest Price: 10900
+AvrPrice: 10783
+Change: -200
+Per Change: -1.83
+ToTal Vol: 22500
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Tập đoàn Bamboo Capital
+Basic Price: 2530
+Lowest Price: 2530
+Highest Price: 2530
+AvrPrice: 0
+Change: 0
+Per Change: 0
+ToTal Vol: 0
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: Tập đoàn Đầu tư và Phát triển Công nghiệp Becamex - CTCP
+Basic Price: 61200
+Lowest Price: 60300
+Highest Price: 61200
+AvrPrice: 60557
+Change: -800
+Per Change: -1.31
+ToTal Vol: 183800
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Phân bón Bình Điền
+Basic Price: 42550
+Lowest Price: 42300
+Highest Price: 43000
+AvrPrice: 42756
+Change: 100
+Per Change: 0.24
+ToTal Vol: 27800
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: Tổng Công ty cổ phần Bia - Rượu - Nước giải khát Hà Nội
+Basic Price: 32000
+Lowest Price: 31050
+Highest Price: 32000
+AvrPrice: 31400
+Change: -850
+Per Change: -2.66
+ToTal Vol: 300
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: Tổng Công ty cổ phần Bảo hiểm Ngân hàng Đầu tư và Phát triển Việt Nam
+Basic Price: 22300
+Lowest Price: 21950
+Highest Price: 22500
+AvrPrice: 22248
+Change: 50
+Per Change: 0.22
+ToTal Vol: 76000
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: Ngân hàng TMCP Đầu tư và Phát triển Việt Nam
+Basic Price: 38000
+Lowest Price: 37800
+Highest Price: 38450
+AvrPrice: 38133
+Change: 400
+Per Change: 1.05
+ToTal Vol: 1986000
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Đầu tư BKG Việt Nam
+Basic Price: 2950
+Lowest Price: 2910
+Highest Price: 2970
+AvrPrice: 2939
+Change: 0
+Per Change: 0
+ToTal Vol: 51000
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Khoáng sản Bình Định
+Basic Price: 15300
+Lowest Price: 15150
+Highest Price: 15400
+AvrPrice: 15222
+Change: -50
+Per Change: -0.33
+ToTal Vol: 22500
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: Tổng Công ty cổ phần Bảo Minh
+Basic Price: 17900
+Lowest Price: 17600
+Highest Price: 17900
+AvrPrice: 17770
+Change: -150
+Per Change: -0.84
+ToTal Vol: 135300
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Nhựa Bình Minh
+Basic Price: 183000
+Lowest Price: 176000
+Highest Price: 184700
+AvrPrice: 177376
+Change: -6900
+Per Change: -3.77
+ToTal Vol: 118600
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Cao su Bến Thành
+Basic Price: 12500
+Lowest Price: 12500
+Highest Price: 12500
+AvrPrice: 12500
+Change: 0
+Per Change: 0
+ToTal Vol: 1000
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Chứng khoán BIDV
+Basic Price: 38200
+Lowest Price: 37850
+Highest Price: 38700
+AvrPrice: 38311
+Change: 300
+Per Change: 0.79
+ToTal Vol: 300000
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Lọc hóa Dầu Bình Sơn
+Basic Price: 16200
+Lowest Price: 16000
+Highest Price: 16500
+AvrPrice: 16211
+Change: -50
+Per Change: -0.31
+ToTal Vol: 6624400
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Nhiệt điện Bà Rịa
+Basic Price: 9300
+Lowest Price: 8990
+Highest Price: 9300
+AvrPrice: 9133
+Change: -200
+Per Change: -2.15
+ToTal Vol: 25800
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Thương mại Dịch vụ Bến Thành
+Basic Price: 34000
+Lowest Price: 34000
+Highest Price: 34000
+AvrPrice: 34000
+Change: 0
+Per Change: 0
+ToTal Vol: 400
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: Tập đoàn Bảo Việt
+Basic Price: 56000
+Lowest Price: 54500
+Highest Price: 56000
+AvrPrice: 55079
+Change: 0
+Per Change: 0
+ToTal Vol: 442800
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP - Tổng công ty nước - môi trường Bình Dương
+Basic Price: 43500
+Lowest Price: 42350
+Highest Price: 43450
+AvrPrice: 42753
+Change: -550
+Per Change: -1.26
+ToTal Vol: 1109000
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Đầu tư và Xây dựng 3-2
+Basic Price: 24000
+Lowest Price: 23500
+Highest Price: 24000
+AvrPrice: 23814
+Change: -500
+Per Change: -2.08
+ToTal Vol: 85400
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Xây dựng 47
+Basic Price: 8890
+Lowest Price: 8850
+Highest Price: 8890
+AvrPrice: 8875
+Change: 0
+Per Change: 0
+ToTal Vol: 9700
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Xây dựng CDC
+Basic Price: 11700
+Lowest Price: 11700
+Highest Price: 11950
+AvrPrice: 11774
+Change: 250
+Per Change: 2.14
+ToTal Vol: 13600
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Đầu tư Phát triển Công nghiệp Thương mại Củ Chi
+Basic Price: 27400
+Lowest Price: 25500
+Highest Price: 26900
+AvrPrice: 26340
+Change: -500
+Per Change: -1.82
+ToTal Vol: 600
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Đầu tư và Phát triển Đô thị Dầu khí Cửu Long
+Basic Price: 6130
+Lowest Price: 6080
+Highest Price: 6150
+AvrPrice: 6104
+Change: 20
+Per Change: 0.33
+ToTal Vol: 135800
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Chương Dương
+Basic Price: 24600
+Lowest Price: 24300
+Highest Price: 25200
+AvrPrice: 24787
+Change: 300
+Per Change: 1.22
+ToTal Vol: 263000
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Thủy điện Miền Trung
+Basic Price: 29450
+Lowest Price: 29350
+Highest Price: 29500
+AvrPrice: 29440
+Change: 50
+Per Change: 0.17
+ToTal Vol: 2600
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP COMA 18
+Basic Price: 8900
+Lowest Price: 8810
+Highest Price: 9000
+AvrPrice: 8886
+Change: -50
+Per Change: -0.56
+ToTal Vol: 19800
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Đầu tư Hạ tầng Kỹ thuật Thành phố Hồ Chí Minh
+Basic Price: 23550
+Lowest Price: 23150
+Highest Price: 24000
+AvrPrice: 23514
+Change: -300
+Per Change: -1.27
+ToTal Vol: 11699700
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Tập đoàn CIC
+Basic Price: 10750
+Lowest Price: 10700
+Highest Price: 10800
+AvrPrice: 10773
+Change: 0
+Per Change: 0
+ToTal Vol: 15200
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Cát Lợi
+Basic Price: 57900
+Lowest Price: 57900
+Highest Price: 57900
+AvrPrice: 0
+Change: 0
+Per Change: 0
+ToTal Vol: 0
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Cảng Cát Lái
+Basic Price: 30550
+Lowest Price: 30500
+Highest Price: 30600
+AvrPrice: 30547
+Change: 50
+Per Change: 0.16
+ToTal Vol: 4000
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Cấp nước Chợ Lớn
+Basic Price: 42800
+Lowest Price: 42800
+Highest Price: 45000
+AvrPrice: 43900
+Change: 0
+Per Change: 0
+ToTal Vol: 3100
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Tập đoàn Công nghệ CMC
+Basic Price: 35400
+Lowest Price: 34950
+Highest Price: 35900
+AvrPrice: 35299
+Change: -200
+Per Change: -0.56
+ToTal Vol: 163900
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Thương nghiệp Cà Mau
+Basic Price: 8390
+Lowest Price: 8390
+Highest Price: 8390
+AvrPrice: 0
+Change: 0
+Per Change: 0
+ToTal Vol: 0
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Camimex Group
+Basic Price: 6380
+Lowest Price: 6320
+Highest Price: 6380
+AvrPrice: 6352
+Change: -30
+Per Change: -0.47
+ToTal Vol: 92300
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP CNG Việt Nam
+Basic Price: 24150
+Lowest Price: 24000
+Highest Price: 24200
+AvrPrice: 24091
+Change: 50
+Per Change: 0.21
+ToTal Vol: 6500
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Vật tư - Xăng Dầu
+Basic Price: 29800
+Lowest Price: 29800
+Highest Price: 29800
+AvrPrice: 0
+Change: 0
+Per Change: 0
+ToTal Vol: 0
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Create Capital Việt Nam
+Basic Price: 9190
+Lowest Price: 9070
+Highest Price: 9600
+AvrPrice: 9199
+Change: 210
+Per Change: 2.29
+ToTal Vol: 2125000
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Bất động sản Thế Kỷ
+Basic Price: 8700
+Lowest Price: 8540
+Highest Price: 9100
+AvrPrice: 8840
+Change: 300
+Per Change: 3.45
+ToTal Vol: 1600300
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Tập đoàn Bất động sản CRV
+Basic Price: 29850
+Lowest Price: 29850
+Highest Price: 29850
+AvrPrice: 0
+Change: 0
+Per Change: 0
+ToTal Vol: 0
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Công nghiệp Cao su Miền Nam
+Basic Price: 13200
+Lowest Price: 13000
+Highest Price: 13300
+AvrPrice: 13130
+Change: 0
+Per Change: 0
+ToTal Vol: 127200
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Hóa chất Cơ bản Miền Nam
+Basic Price: 28250
+Lowest Price: 27900
+Highest Price: 28300
+AvrPrice: 28038
+Change: -250
+Per Change: -0.88
+ToTal Vol: 214900
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Xây dựng Coteccons
+Basic Price: 77600
+Lowest Price: 77600
+Highest Price: 78800
+AvrPrice: 78055
+Change: 700
+Per Change: 0.9
+ToTal Vol: 287200
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP City Auto
+Basic Price: 19250
+Lowest Price: 18950
+Highest Price: 19300
+AvrPrice: 19135
+Change: -250
+Per Change: -1.3
+ToTal Vol: 314100
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: Ngân hàng TMCP Công Thương Việt Nam
+Basic Price: 35000
+Lowest Price: 34700
+Highest Price: 35300
+AvrPrice: 34900
+Change: 300
+Per Change: 0.86
+ToTal Vol: 9502300
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Đầu tư Phát triển Cường Thuận IDICO
+Basic Price: 22850
+Lowest Price: 22500
+Highest Price: 22850
+AvrPrice: 22652
+Change: -150
+Per Change: -0.66
+ToTal Vol: 255500
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: Tổng Công ty cổ phần Công trình Viettel
+Basic Price: 84000
+Lowest Price: 83000
+Highest Price: 84500
+AvrPrice: 83605
+Change: -500
+Per Change: -0.6
+ToTal Vol: 188600
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Chứng khoán VietinBank
+Basic Price: 34550
+Lowest Price: 34150
+Highest Price: 35000
+AvrPrice: 34670
+Change: 250
+Per Change: 0.72
+ToTal Vol: 692100
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP CMC
+Basic Price: 26500
+Lowest Price: 27350
+Highest Price: 27350
+AvrPrice: 27350
+Change: 850
+Per Change: 3.21
+ToTal Vol: 100
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Phát triển Đô thị Công nghiệp số 2
+Basic Price: 34650
+Lowest Price: 34550
+Highest Price: 34800
+AvrPrice: 34659
+Change: 150
+Per Change: 0.43
+ToTal Vol: 31800
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Tập đoàn Khách sạn Đông Á
+Basic Price: 3730
+Lowest Price: 3720
+Highest Price: 3740
+AvrPrice: 3728
+Change: 0
+Per Change: 0
+ToTal Vol: 83200
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Đầu tư du lịch và Phát triển Thủy sản
+Basic Price: 8140
+Lowest Price: 8100
+Highest Price: 8620
+AvrPrice: 8318
+Change: 460
+Per Change: 5.65
+ToTal Vol: 3100
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Tập đoàn Dabaco Việt Nam
+Basic Price: 28000
+Lowest Price: 28100
+Highest Price: 28650
+AvrPrice: 28478
+Change: 400
+Per Change: 1.43
+ToTal Vol: 7294200
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Dược - Trang thiết bị Y tế Bình Định (Bidiphar)
+Basic Price: 48300
+Lowest Price: 47600
+Highest Price: 48300
+AvrPrice: 48026
+Change: 0
+Per Change: 0
+ToTal Vol: 1118700
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Dược phẩm Bến Tre
+Basic Price: 11350
+Lowest Price: 11250
+Highest Price: 11350
+AvrPrice: 11333
+Change: -100
+Per Change: -0.88
+ToTal Vol: 1900
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP DICERA Holdings
+Basic Price: 10650
+Lowest Price: 10500
+Highest Price: 10650
+AvrPrice: 10550
+Change: -100
+Per Change: -0.94
+ToTal Vol: 103300
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Dược phẩm Cửu Long
+Basic Price: 45500
+Lowest Price: 42350
+Highest Price: 45800
+AvrPrice: 42749
+Change: -3000
+Per Change: -6.59
+ToTal Vol: 1098100
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP - Tổng công ty Phân bón Dầu khí Cà Mau
+Basic Price: 32450
+Lowest Price: 32000
+Highest Price: 32450
+AvrPrice: 32209
+Change: -350
+Per Change: -1.08
+ToTal Vol: 963600
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Tập đoàn Hóa chất Đức Giang
+Basic Price: 68600
+Lowest Price: 64500
+Highest Price: 69000
+AvrPrice: 66289
+Change: -3600
+Per Change: -5.25
+ToTal Vol: 9752200
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Thế Giới Số
+Basic Price: 39800
+Lowest Price: 39250
+Highest Price: 40200
+AvrPrice: 39581
+Change: 200
+Per Change: 0.5
+ToTal Vol: 1267300
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Hóa An
+Basic Price: 67300
+Lowest Price: 66000
+Highest Price: 67900
+AvrPrice: 66575
+Change: -400
+Per Change: -0.59
+ToTal Vol: 639646
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Đông Hải Bến Tre
+Basic Price: 34100
+Lowest Price: 33400
+Highest Price: 34100
+AvrPrice: 33554
+Change: -200
+Per Change: -0.59
+ToTal Vol: 210000
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Dược Hậu Giang
+Basic Price: 101300
+Lowest Price: 101000
+Highest Price: 101300
+AvrPrice: 101168
+Change: -200
+Per Change: -0.2
+ToTal Vol: 11900
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Thương mại và Khai thác Khoáng sản Dương Hiếu
+Basic Price: 6100
+Lowest Price: 5830
+Highest Price: 6100
+AvrPrice: 5914
+Change: 0
+Per Change: 0
+ToTal Vol: 26400
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: Tổng Công ty cổ phần Đầu tư Phát triển Xây dựng
+Basic Price: 18050
+Lowest Price: 18100
+Highest Price: 18700
+AvrPrice: 18307
+Change: 150
+Per Change: 0.83
+ToTal Vol: 10343500
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Tập đoàn Đức Long Gia Lai
+Basic Price: 2650
+Lowest Price: 2600
+Highest Price: 2670
+AvrPrice: 2630
+Change: -20
+Per Change: -0.75
+ToTal Vol: 1408600
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Xuất nhập khẩu Y Tế DOMESCO
+Basic Price: 59900
+Lowest Price: 59900
+Highest Price: 59900
+AvrPrice: 59900
+Change: 0
+Per Change: 0
+ToTal Vol: 1000
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Tập đoàn Đạt Phương
+Basic Price: 41250
+Lowest Price: 40700
+Highest Price: 41400
+AvrPrice: 40979
+Change: -450
+Per Change: -1.09
+ToTal Vol: 228200
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: Tổng Công ty Phân bón và Hóa chất Dầu khí - CTCP
+Basic Price: 22200
+Lowest Price: 22100
+Highest Price: 22450
+AvrPrice: 22244
+Change: 150
+Per Change: 0.68
+ToTal Vol: 1498700
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Cao su Đồng Phú
+Basic Price: 37250
+Lowest Price: 36950
+Highest Price: 37450
+AvrPrice: 37075
+Change: -250
+Per Change: -0.67
+ToTal Vol: 195900
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Tập đoàn Điện Quang
+Basic Price: 10200
+Lowest Price: 10200
+Highest Price: 10250
+AvrPrice: 10225
+Change: 0
+Per Change: 0
+ToTal Vol: 3400
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Cao su Đà Nẵng
+Basic Price: 14900
+Lowest Price: 14750
+Highest Price: 15000
+AvrPrice: 14864
+Change: 0
+Per Change: 0
+ToTal Vol: 130400
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP DRH Holdings
+Basic Price: 2400
+Lowest Price: 2360
+Highest Price: 2410
+AvrPrice: 2376
+Change: -10
+Per Change: -0.42
+ToTal Vol: 276600
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Thủy điện - Điện Lực 3
+Basic Price: 46500
+Lowest Price: 46500
+Highest Price: 48000
+AvrPrice: 46568
+Change: 0
+Per Change: 0
+ToTal Vol: 14200
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Chứng khoán DSC
+Basic Price: 15400
+Lowest Price: 15050
+Highest Price: 15300
+AvrPrice: 15183
+Change: -150
+Per Change: -0.97
+ToTal Vol: 11753000
+
+Trading Date: 12/23/2025 17:00:00
+Stock Name: CTCP Chứng khoán DNSE
+Basic Price: 26400
+Lowest Price: 26350
+Highest Price: 26900
+AvrPrice: 26575
+Change: 400
+Per Change: 1.52
+ToTal Vol: 458500
+
